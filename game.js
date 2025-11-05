@@ -2,6 +2,7 @@
 let map;
 let guessMarker;
 let actualMarker;
+let connectionLine;
 let days = [];
 let currentDay = null;
 let currentRound = 0;
@@ -126,6 +127,10 @@ function startRound() {
         map.removeLayer(actualMarker);
         actualMarker = null;
     }
+    if (connectionLine) {
+        map.removeLayer(connectionLine);
+        connectionLine = null;
+    }
 
     // Reset UI
     document.getElementById('submit-btn').disabled = true;
@@ -169,6 +174,17 @@ function submitGuess() {
             iconAnchor: [10, 28]
         })
     }).addTo(map);
+
+    // Draw line between guess and actual location
+    connectionLine = L.polyline(
+        [[guessLat, guessLng], [actualLat, actualLng]],
+        {
+            color: '#667eea',
+            weight: 3,
+            opacity: 0.7,
+            dashArray: '10, 5'
+        }
+    ).addTo(map);
 
     // Calculate distance
     const distance = calculateDistance(guessLat, guessLng, actualLat, actualLng);
