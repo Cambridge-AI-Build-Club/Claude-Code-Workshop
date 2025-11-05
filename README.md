@@ -1,4 +1,4 @@
-# Guessbridge 🎯
+# Guessbridge
 
 A simple browser game I built to test how well people know Cambridge. Look at a photo, guess where it was taken on a map, and see how close you were. That's it!
 
@@ -55,29 +55,8 @@ GAMEPLAY FLOW:
 TECHNICAL REQUIREMENTS:
 - Vanilla JavaScript (no frameworks)
 - Leaflet.js for maps with OpenStreetMap tiles
-- Distance calculated using Haversine formula
 - Scoring: 1000 * e^(-0.001 * distance) so closer guesses = higher scores
-- Custom CSS pin markers (small, thin - 20x28px): red for guesses, green for actual
-- All screens managed via class toggling (.screen.active)
-- Responsive: side-by-side on desktop, stacked on mobile
-
-DATA STRUCTURE (locations.json):
-{
-  "days": [
-    {
-      "id": 1,
-      "name": "Day 1",
-      "locations": [
-        {
-          "image": "images/Day 1/location.jpg",
-          "lat": 52.2053,
-          "lng": 0.1218,
-          "name": "Location Name"
-        }
-      ]
-    }
-  ]
-}
+- Screen format: side-by-side on desktop, stacked on mobile
 
 FEATURES NEEDED:
 - GPS coordinate extraction from image EXIF data if available
