@@ -1,0 +1,154 @@
+{
+  "days": [
+    {
+      "id": 1,
+      "name": "Day 1",
+      "locations": [
+        {
+          "image": "images/Day 1/Botanical Gardens.jpeg",
+          "lat": 52.1949,
+          "lng": 0.122739,
+          "name": "Botanical Gardens"
+        },
+        {
+          "image": "images/Day 1/Espresso Lane Cafe.jpeg",
+          "lat": 52.202289,
+          "lng": 0.117997,
+          "name": "Espresso Lane Cafe"
+        },
+        {
+          "image": "images/Day 1/Squire Law Library.jpeg",
+          "lat": 52.201703,
+          "lng": 0.109364,
+          "name": "Squire Law Library"
+        },
+        {
+          "image": "images/Day 1/Trinity Bar.jpeg",
+          "lat": 52.206783,
+          "lng": 0.117789,
+          "name": "Trinity Bar"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Day 2",
+      "locations": [
+        {
+          "image": "images/Day 2/Fitz Museum.jpeg",
+          "lat": 52.199756,
+          "lng": 0.120558,
+          "name": "Fitz Museum"
+        },
+        {
+          "image": "images/Day 2/Institute for Manufacturing.jpeg",
+          "lat": 52.209739,
+          "lng": 0.087514,
+          "name": "Institute for Manufacturing"
+        },
+        {
+          "image": "images/Day 2/Selwyn College Hall.jpg",
+          "lat": 52.200633,
+          "lng": 0.106306,
+          "name": "Selwyn College Hall"
+        },
+        {
+          "image": "images/Day 2/University Sports Centre.jpeg",
+          "lat": 52.208478,
+          "lng": 0.086336,
+          "name": "University Sports Centre"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Day 3",
+      "locations": [
+        {
+          "image": "images/Day 3/British Antarctic Survey.jpeg",
+          "lat": 52.212794,
+          "lng": 0.080975,
+          "name": "British Antarctic Survey"
+        },
+        {
+          "image": "images/Day 3/Jesus Lane.jpeg",
+          "lat": 52.20805,
+          "lng": 0.125589,
+          "name": "Jesus Lane"
+        },
+        {
+          "image": "images/Day 3/Pembroke (Dolby Court).jpeg",
+          "lat": 52.2014,
+          "lng": 0.117728,
+          "name": "Pembroke (Dolby Court)"
+        },
+        {
+          "image": "images/Day 3/Scudamore's.jpeg",
+          "lat": 52.201575,
+          "lng": 0.116072,
+          "name": "Scudamore's"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Day 4",
+      "locations": [
+        {
+          "image": "images/Day 4/Cambridge Fire Station.jpeg",
+          "lat": 52.202664,
+          "lng": 0.130731,
+          "name": "Cambridge Fire Station"
+        },
+        {
+          "image": "images/Day 4/Chemistry Department.jpeg",
+          "lat": 52.197825,
+          "lng": 0.124942,
+          "name": "Chemistry Department"
+        },
+        {
+          "image": "images/Day 4/Kiki's.jpeg",
+          "lat": 52.204394,
+          "lng": 0.120067,
+          "name": "Kiki's"
+        },
+        {
+          "image": "images/Day 4/Reiss.jpeg",
+          "lat": 52.207053,
+          "lng": 0.118208,
+          "name": "Reiss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Day 5",
+      "locations": [
+        {
+          "image": "images/Day 5/Cavendish Laboratory.jpeg",
+          "lat": 52.211169,
+          "lng": 0.090722,
+          "name": "Cavendish Laboratory"
+        },
+        {
+          "image": "images/Day 5/Great St Mary's.jpeg",
+          "lat": 52.205314,
+          "lng": 0.117925,
+          "name": "Great St Mary's"
+        },
+        {
+          "image": "images/Day 5/Queens College.jpeg",
+          "lat": 52.203606,
+          "lng": 0.114072,
+          "name": "Queens College"
+        },
+        {
+          "image": "images/Day 5/St John's.jpeg",
+          "lat": 52.208283,
+          "lng": 0.1184,
+          "name": "St John's"
+        }
+      ]
+    }
+  ]
+}
