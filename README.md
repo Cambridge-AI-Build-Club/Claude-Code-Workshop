@@ -2,9 +2,7 @@
 
 A single-player browser-based geography game that challenges players to identify locations around Cambridge, UK from photographs. Players place markers on an interactive map to guess where photos were taken, earning points based on accuracy.
 
-![Game Preview](screenshot.png)
-
-## 🎮 Game Features
+## Game Features
 
 - **5 Days of Challenges**: Choose from 5 different days, each containing 4 unique location challenges
 - **Side-by-Side Interface**: Image on the left, interactive OpenStreetMap on the right for simultaneous viewing
@@ -14,7 +12,7 @@ A single-player browser-based geography game that challenges players to identify
 - **Results Analytics**: Detailed breakdown showing performance on each round
 - **Responsive Design**: Works on desktop and mobile devices
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -82,7 +80,7 @@ guessbridge_cuabc_demo/
 - **Screen Management**: Class-based screen switching system
 - **GPS Extraction**: Python script to extract coordinates from image EXIF data
 
-## 📝 How This Was Built: Prompt Engineering Guide
+## How This Was Built: Prompt Engineering Guide
 
 This project was built entirely using AI assistance (Claude Code). Here's the sequence of prompts used to replicate this project:
 
@@ -204,7 +202,7 @@ Maximum score per round: Edit line 222 in `game.js`
 const maxScore = 1000; // Change to desired max score
 ```
 
-## 📊 Current Locations
+## Current Locations
 
 **Day 1**: Botanical Gardens, Espresso Lane Cafe, Squire Law Library, Trinity Bar
 **Day 2**: Fitz Museum, Institute for Manufacturing, Selwyn College Hall, University Sports Centre
@@ -212,25 +210,17 @@ const maxScore = 1000; // Change to desired max score
 **Day 4**: Cambridge Fire Station, Chemistry Department, Kiki's, Reiss
 **Day 5**: Cavendish Laboratory, Great St Mary's, Queens College, St John's
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
-
-MIT License - feel free to use this project for any purpose.
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Built with Claude Code (Anthropic)
 - Map data © OpenStreetMap contributors
 - Images taken around Cambridge, UK
 - Inspired by GeoGuessr
 
-## 📞 Contact
+## Contact
 
 For questions or suggestions, please open an issue on GitHub.
-
----
-
-**Note**: This project requires a local web server to run due to browser security restrictions with loading local JSON files.
